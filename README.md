@@ -4,7 +4,7 @@
 Criar um segundo cérebro sobre os ensinamentos de Joe Reis e Matt Housley em engenharia de dados, com foco no ciclo de vida da engenharia de dados.
 
 ## Fontes
-Vídeos, artigos, anotações de estudo e páginas sobre o livro. Parte é material de terceiros, e não dos próprios autores.
+Vídeos, artigos, anotações de estudo e páginas sobre o livro. Parte é material de terceiros, e não dos próprios autores. A lista foi gerada pelo notebook; (2×) indica título repetido.
 
 ### Vídeos
 - "Stop Building AI on Garbage Data!" —Joe Reis, The GURU of DATA ENGINEERING Reveals the Brutal Truth
@@ -73,40 +73,40 @@ Cada print mostra uma das fontes citadas, aberta. As outras citações numeradas
 
 **Fonte confirmada no print:** kantarcise/learningFundamentalsOfDataEngine...
 
-![Resposta](prints/arquitetura-resposta.png)
+![Resposta](arquitetura-resposta.png)
 
-![Fonte aberta](prints/arquitetura-fonte.png)
+![Fonte aberta](arquitetura-fonte.png)
 
 ### 2. Quais são os principais pilares da engenharia de dados para iniciantes, segundo Reis e Husley liste em tópicos
 **Resposta (resumo):** focar em princípios duradouros, que não dependem de ferramentas, começando pelas cinco etapas do ciclo de vida.
 
 **Fonte confirmada no print:** Data Engineering Books: 7 Worth Reading...
 
-![Resposta](prints/pilares-resposta.png)
+![Resposta](pilares-resposta.png)
 
-![Fonte aberta](prints/pilares-fonte.png)
+![Fonte aberta](pilares-fonte.png)
 
 ### 3. Quais são as etapas do ciclo de vida da engenharia de dados?
 **Resposta (resumo):** geração, armazenamento, ingestão, transformação e entrega. O armazenamento sustenta as demais.
 
 **Fonte confirmada no print:** O ciclo de vida da engenharia de dados · Codex...
 
-![Resposta](prints/ciclo-resposta.png)
+![Resposta](ciclo-resposta.png)
 
-![Fonte aberta](prints/ciclo-fonte.png)
+![Fonte aberta](ciclo-fonte.png)
 
 ### 4. Como se faz herança em Java? (fora do tema)
 **Resposta (resumo):** as fontes não explicam. Java aparece apenas como exemplo de linguagem JVM entre as habilidades recomendadas.
 
 **Fonte confirmada no print:** Os Fundamentos da Engenharia de Dados: Desc...
 
-![Resposta](prints/heranca-resposta.png)
+![Resposta](heranca-resposta.png)
 
-![Fonte aberta](prints/heranca-fonte.png)
+![Fonte aberta](heranca-fonte.png)
 
 ## Materiais
-- [Mapa mental](materiais/mapa-mental.png)
-- [Slides](materiais/slides.pdf)
+- [Mapa mental](mapa-mental.png)
+- [Slides](slides.pdf)
 
 ## Limitações que observei
 Os materiais são gerados por IA e precisam de revisão. Nos slides, há texto ilegível em algumas ilustrações, e expressões como armazenamento “infinito” e fundamentos “imutáveis” são exageros.
